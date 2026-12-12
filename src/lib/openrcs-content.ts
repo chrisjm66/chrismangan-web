@@ -1,6 +1,8 @@
 /** Edit this file to update the OpenRCS landing page. */
 export const openRcsContent = {
 	title: 'OpenRCS',
+	summary:
+		'Open Source Rail Control Simulator, a detailed & open source railroad signalling simulator',
 	intro:
 		'Open Source Rail Control Simulator is a realistic, intuitive, and fun railroad signalling simulation. Open source and available for all major desktop operating systems (Windows, Mac, Linux).',
 	primaryLink: {

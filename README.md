@@ -1,42 +1,35 @@
-# sv
+# Chris Mangan
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+A text-first personal site built with SvelteKit and TypeScript. The homepage and
+OpenRCS page are prerendered HTML with no client JavaScript.
 
-## Creating a project
-
-If you're seeing this, you've probably already done this step. Congrats!
-
-```sh
-# create a new project
-npx sv create my-app
-```
-
-To recreate this project with the same configuration:
+## Development
 
 ```sh
-# recreate this project
-pnpm dlx sv@0.17.0 create --template minimal --types ts --add prettier eslint tailwindcss="plugins:typography,forms" ai-tools="ide:claude-code,other+delivery:plugin" --install pnpm ./chrismangan-web
+pnpm install
+pnpm dev
 ```
 
-## Developing
-
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+## Validation and build
 
 ```sh
-npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
+pnpm check
+pnpm lint
+pnpm build
+pnpm preview
 ```
 
-## Building
+The build writes static files to `build/`. It also renders the existing error
+component into `build/404.html`, so unknown URLs retain the site's navigation
+and styling. Cloudflare serves these files directly; no application Worker is
+required. `pnpm deploy` publishes the static build using the existing Wrangler
+configuration.
 
-To create a production version of your app:
+## Editing
 
-```sh
-npm run build
-```
-
-You can preview the production build with `npm run preview`.
-
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+- All styles live in `src/app.css`; use plain semantic HTML in components.
+- Shared navigation lives in `src/lib/components/SiteNav.svelte`.
+- OpenRCS copy lives in `src/lib/openrcs-content.ts`.
+- Update the footer date when changing page content. The project year reflects
+  its first appearance in this repository (2026).
+- Automatic dark colors follow the operating system through CSS.

@@ -2,10 +2,10 @@
 	"$schema": "node_modules/wrangler/config-schema.json",
 	"name": "chrismangan-web",
 	"compatibility_date": "2026-08-16",
-	"main": ".svelte-kit/cloudflare/_worker.js",
 	"assets": {
-		"binding": "ASSETS",
-		"directory": ".svelte-kit/cloudflare"
+		"directory": "build",
+		"html_handling": "auto-trailing-slash",
+		"not_found_handling": "404-page"
 	},
 	"workers_dev": true,
 	"preview_urls": true,

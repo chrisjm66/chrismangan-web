@@ -1,93 +1,114 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import SiteNav from '#lib/components/SiteNav.svelte';
+	import { openRcsContent } from '#lib/openrcs-content.js';
 </script>
 
 <svelte:head>
 	<title>Chris Mangan</title>
-	<meta name="description" content="The personal site of Chris Mangan." />
+	<meta name="description" content="Chris Mangan - Personal Site" />
 </svelte:head>
 
-<main class="bg-[#f2ecff] text-[#1e1630]">
-	<div class="absolute inset-x-0 top-0 z-10 px-6 pt-5 sm:px-8">
-		<SiteNav />
-	</div>
-	<section class="relative grid min-h-svh place-items-center px-6" aria-labelledby="page-title">
-		<div class="relative -translate-y-6 text-center sm:-translate-y-10">
-			<h1
-				id="page-title"
-				class="m-0 text-[clamp(3rem,7vw,5.25rem)] leading-[.92] font-semibold tracking-[-.055em]"
-			>
-				Chris Mangan
-			</h1>
+<h1>Chris Mangan</h1>
+<p class="muted">Pilot, CS/Math Student, Undergraduate Researcher.</p>
+<SiteNav />
 
-			<nav class="mt-8 flex flex-wrap justify-center gap-5" aria-label="Social links">
-				<a
-					class="group inline-flex items-center gap-1.5 border-b border-[#6f3cc3]/30 pb-1 text-sm font-medium text-[#6f3cc3] no-underline transition-[border-color,color,transform] duration-150 ease-out hover:border-[#6f3cc3] hover:text-[#4e2593] focus-visible:ring-3 focus-visible:ring-[#6f3cc3]/35 focus-visible:outline-none active:translate-y-px"
-					href="https://www.linkedin.com/in/manganchris/"
-					target="_blank"
-					rel="noopener noreferrer"
-				>
-					LinkedIn
+<hr />
 
-					<span class="transition-transform duration-150 group-hover:translate-x-0.5">↗</span>
-				</a>
+<h2>About</h2>
+<p>
+	I am a Computer Science and Mathematics student at Monmouth University. For CS, I am mostly interested in solutions engineering, DevOps, operating systems, and cybersecurity. On the
+	math side of things, I am interested in calculus, statistics, and mathematical modeling. I enjoy
+	my general coursework, creating technical projects, and conducting research in both the world of
+	computer science and mathematics.
+</p>
+<p>
+	I also hold a private pilot license with an instrument rating for single-engine aircraft. I have
+	been interested in aviation since I was nine years old.
+</p>
 
-				<a
-					class="group inline-flex items-center gap-1.5 border-b border-[#6f3cc3]/30 pb-1 text-sm font-medium text-[#6f3cc3] no-underline transition-[border-color,color,transform] duration-150 ease-out hover:border-[#6f3cc3] hover:text-[#4e2593] focus-visible:ring-3 focus-visible:ring-[#6f3cc3]/35 focus-visible:outline-none active:translate-y-px"
-					href="https://github.com/chrisjm66"
-					target="_blank"
-					rel="noopener noreferrer"
-				>
-					GitHub
+<hr />
 
-					<span class="transition-transform duration-150 group-hover:translate-x-0.5">↗</span>
-				</a>
-			</nav>
-		</div>
-		<a
-			class="absolute bottom-8 inline-flex items-center gap-2 text-xs font-medium tracking-[.08em] text-[#5a4f73] uppercase no-underline transition-colors hover:text-[#6f3cc3] focus-visible:ring-3 focus-visible:ring-[#6f3cc3]/35 focus-visible:outline-none"
-			href={resolve('#openrcs-project')}>Scroll <span aria-hidden="true">↓</span></a
-		>
-	</section>
+<h2>Education</h2>
+<p>
+	<strong>Monmouth University</strong> — B.S. Computer Science and B.S. Mathematics. Expected
+	graduation: <time datetime="2027-12"> December 2027 </time>.
+</p>
+<p>
+	<strong>Brookdale Community College</strong> — A.S. Computer Science. Graduated
+	<time datetime="2025-05"> May 2025 </time>.
+</p>
 
-	<section
-		class="relative mx-auto grid max-w-300 items-stretch gap-10 px-6 pt-8 pb-20 sm:pt-12 sm:pb-28 md:grid-cols-[1.1fr_.9fr]"
-		id="openrcs-project"
-		aria-labelledby="project-title"
-	>
-		<div class="flex min-h-72 flex-col py-6 sm:py-8">
-			<div>
-				<h2
-					id="project-title"
-					class="m-0 text-[clamp(2rem,4vw,3.5rem)] leading-none font-semibold tracking-[-.055em]"
-				>
-					OpenRCS
-				</h2>
-				<p
-					class="mt-4 mb-0 max-w-110 text-[clamp(1rem,1.4vw,1.125rem)] leading-relaxed text-[#5a4f73]"
-				>
-					Open Source Rail Control Simulator, a detailed & open source railroad signalling simulator
-				</p>
-			</div>
-			<a
-				class="mt-auto inline-flex w-fit items-center gap-2 text-sm font-semibold text-[#6f3cc3] no-underline transition-transform duration-150 hover:translate-x-1 focus-visible:ring-3 focus-visible:ring-[#6f3cc3]/35 focus-visible:outline-none"
-				href={resolve('openrcs')}>View project <span>→</span></a
-			>
-		</div>
-		<a
-			class="group relative min-h-60 overflow-hidden bg-[#1e1630] [background:linear-gradient(135deg,#281b43,#1e1630)] focus-visible:ring-3 focus-visible:ring-[#6f3cc3]/35 focus-visible:outline-none"
-			href={resolve('openrcs')}
-			aria-label="View OpenRCS"
-		>
-			<div class="absolute inset-x-0 top-1/2 border-t border-[#c5a9ff]/25"></div>
+<hr />
 
-			<div
-				class="absolute top-[30%] right-[20%] size-3 rounded-full border border-[#c5a9ff]/55"
-			></div>
-			<div
-				class="absolute bottom-[30%] left-[22%] h-px w-[48%] bg-[#c5a9ff]/35 transition-transform duration-150 group-hover:translate-x-3"
-			></div>
-		</a>
-	</section>
-</main>
+<h2>Research</h2>
+<p>
+	<strong>Modeling Misinformation By Simulating Opinion Dynamics in Social Deduction Games</strong>
+	- Received grant funding to present at ICUNJ <time datetime="2027">2027</time> Research Symposium.
+</p>
+<p>
+	<strong>Modeling Social Deduction Games Through Opinion Dynamics</strong> — A mathematical study
+	of trust, misinformation, and opinion formation in social deduction games.
+	<time datetime="2026">2026</time>.
+</p>
+<p>
+	Presented at the Monmouth University Summer <time datetime="2026">2026</time>
+	Research Symposium and received grant funding to present at ICUNJ
+	<time datetime="2027">2027</time> Research Symposium (see
+	<i>"Modeling Misinformation By Simulating Opinion Dynamics in Social Deduction Games"</i>).
+</p>
+<p>
+	<strong>
+		Battle of the Anti-Cheats: Examining Digital Forensics Patterns in Kernel-Level Video Game
+		Anti-Cheats
+	</strong>
+	— Co-authored a research paper on Riot Vanguard, FACEIT, and BattlEye, studying memory acquisition and
+	forensic visibility with WinPmem, Velociraptor, and Volatility 3.
+	<time datetime="2026">2026</time>.
+</p>
+
+<hr />
+
+<h2>Projects</h2>
+<p id="openrcs-project">
+	<strong><a href={resolve('openrcs')}>{openRcsContent.title}</a></strong> —
+	{openRcsContent.summary}. <time datetime="2026">2026</time>
+</p>
+<p>
+	<strong>PGx Result Wallet and Medication Checker</strong> — Co-developed a React and TypeScript
+	pharmacogenomics prototype with 26 evidence-linked rules covering six genes and seven medications,
+	using fictional patient data.
+	<time datetime="2026">2026</time>.
+</p>
+<p>
+	<strong><a href="https://github.com/chrisjm66/ezlog">EZLog</a></strong> — Built a flight logbook
+	with React, Express, TypeScript, MySQL, and Docker.
+	<time datetime="2025">2025</time>.
+</p>
+
+<hr />
+
+<h2>Experience</h2>
+<p>
+	<strong>ClassKills — Software Engineering Intern</strong>.
+	<time datetime="2025-11">November 2025</time>–present.
+</p>
+<p>
+	<strong>Monmouth University — Math Tutor</strong>.
+	<time datetime="2025-10">October 2025</time>–present.
+</p>
+
+<hr />
+
+<h2>Certifications</h2>
+<p>
+	<strong>Certified in Cybersecurity (CC)</strong> — ISC2. <time datetime="2026">2026</time>.
+</p>
+<p>
+	<strong>Private Pilot, ASEL/IR</strong> — Federal Aviation Administration.
+	<time datetime="2023">2023, 2025 (IR)</time>.
+</p>
+
+<hr />
+
+<p><small>Updated 2026</small></p>
