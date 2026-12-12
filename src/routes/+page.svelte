@@ -81,7 +81,7 @@
 	<time datetime="2026">2026</time>.
 </p>
 <p>
-	<strong><a href="https://github.com/chrisjm66/ezlog">EZLog</a></strong> — Built a flight logbook
+	<strong><a href="https://github.com/chrisjm66/ezlog">ezlog</a></strong> — Built a flight logbook
 	with React, Express, TypeScript, MySQL, and Docker.
 	<time datetime="2025">2025</time>.
 </p>
