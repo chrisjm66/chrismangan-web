@@ -63,7 +63,7 @@
 		Anti-Cheats
 	</strong>
 	— Co-authored a research paper on Riot Vanguard, FACEIT, and BattlEye, studying memory acquisition and
-	forensic visibility with WinPmem, Velociraptor, and Volatility 3. Currently in review process.
+	forensic visibility with WinPmem, Velociraptor, and Volatility 3. The paper is currently in the peer-review process.
 	<time datetime="2026">2026</time>.
 </p>
 
