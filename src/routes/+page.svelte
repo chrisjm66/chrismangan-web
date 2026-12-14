@@ -62,8 +62,8 @@
 		Battle of the Anti-Cheats: Examining Digital Forensics Patterns in Kernel-Level Video Game
 		Anti-Cheats
 	</strong>
-	— Co-authored a research paper on Riot Vanguard, FACEIT, and BattlEye, studying memory acquisition and
-	forensic visibility with WinPmem, Velociraptor, and Volatility 3. The paper is currently in the peer-review process.
+	— Co-authored a research paper on Riot Vanguard, FACEIT, and BattlEye, examining memory acquisition and
+	forensic visibility with WinPmem, Velociraptor, and Volatility 3. Submitted to IEEE ISDFS 2027. The paper is currently in the peer-review process.
 	<time datetime="2026">2026</time>.
 </p>
 
